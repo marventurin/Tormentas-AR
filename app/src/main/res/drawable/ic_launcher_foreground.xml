@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Stylized cloud behind the lightning bolt (glowing semi-transparent cyan/white) -->
+    <path
+        android:pathData="M35,55 a12,12 0 0,1 12,-12 h14 a16,16 0 0,1 16,16 a12,12 0 0,1 -12,12 H39 a10,10 0 0,1 -4,-16 z"
+        android:strokeWidth="1.5"
+        android:strokeColor="#4400E5FF">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="35"
+                android:startY="43"
+                android:endX="77"
+                android:endY="71">
+                <item android:offset="0.0" android:color="#3300E5FF" />
+                <item android:offset="1.0" android:color="#1D2A4F" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Super-sharp Electric Lightning Bolt centered and scaled inside safe zone -->
+    <path
+        android:pathData="M60,16 L38,52 L53,52 L44,88 L74,46 L56,46 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="38"
+                android:startY="16"
+                android:endX="74"
+                android:endY="88">
+                <item android:offset="0.0" android:color="#FFFFFF" />
+                <item android:offset="0.4" android:color="#FFE500" />
+                <item android:offset="1.0" android:color="#FF7F00" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>
